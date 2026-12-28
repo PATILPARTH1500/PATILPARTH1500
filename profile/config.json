@@ -1,0 +1,159 @@
+{
+  "username": "PATILPARTH1500",
+  "name": "PARTH PATIL",
+  "role": "SOFTWARE ENGINEER  |  AI / ML · FULL-STACK · IOT",
+  "location": "NAVI MUMBAI, INDIA",
+  "coords": "19.03°N 73.02°E",
+  "institution": "MGM COE · B.TECH EXTC",
+  "portfolioDomain": "parth-patil-jade.vercel.app",
+  "avatar": "profile/avatar.jpg",
+  "currentFocus": "Co-Founder & CTO @ MEDIMESH — engineering scientific ML, healthcare systems & embedded telemetry.",
+  "about": [
+    {
+      "num": "01",
+      "period": "2025—29",
+      "tag": "EDUCATION",
+      "title": "MGM College of Engg.",
+      "detail": "Pursuing B.Tech in Electronics & Telecom, bridging software and hardware."
+    },
+    {
+      "num": "02",
+      "period": "ACTIVE",
+      "tag": "STARTUP",
+      "title": "Co-Founder & CTO",
+      "detail": "Building MEDIMESH — verified healthcare discovery across India."
+    },
+    {
+      "num": "03",
+      "period": "2026",
+      "tag": "SPACE AI",
+      "title": "ISRO Aditya-L1 ML",
+      "detail": "Shipped TEJAS solar-flare forecaster (0.847 ROC-AUC, ~29m lead)."
+    },
+    {
+      "num": "04",
+      "period": "2024—25",
+      "tag": "INTERNSHIP",
+      "title": "SYS Shipping & Logistics",
+      "detail": "7-month SWE internship; shipped sysshipping.com & internal QA fixes."
+    }
+  ],
+  "arsenal": [
+    {
+      "code": "01",
+      "title": "LANGUAGES",
+      "items": [
+        { "name": "Python", "icon": "python" },
+        { "name": "TypeScript", "icon": "typescript" },
+        { "name": "JavaScript", "icon": "javascript" },
+        { "name": "C++", "icon": "cplusplus" }
+      ]
+    },
+    {
+      "code": "02",
+      "title": "FULL-STACK",
+      "items": [
+        { "name": "React", "icon": "react" },
+        { "name": "Next.js", "icon": "nextdotjs" },
+        { "name": "Node.js", "icon": "nodedotjs" },
+        { "name": "Tailwind CSS", "icon": "tailwindcss" }
+      ]
+    },
+    {
+      "code": "03",
+      "title": "AI & SCIENTIFIC",
+      "items": [
+        { "name": "PyTorch", "icon": "pytorch" },
+        { "name": "Scikit-learn", "icon": "scikitlearn" },
+        { "name": "OpenCV", "icon": "opencv" },
+        { "name": "Pandas / NumPy", "icon": "pandas" }
+      ]
+    },
+    {
+      "code": "04",
+      "title": "INFRA & IOT",
+      "items": [
+        { "name": "PostgreSQL / Prisma", "icon": "postgresql" },
+        { "name": "Supabase", "icon": "supabase" },
+        { "name": "ESP32 / Sensors", "icon": "espressif" },
+        { "name": "Linux / Git", "icon": "linux" }
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "code": "SYS-01",
+      "name": "TEJAS",
+      "repo": "PATILPARTH1500/TEJAS",
+      "description": "Solar-flare nowcasting & forecasting on Aditya-L1 SoLEXS/HEL1OS X-ray data. 15,459 events, 97% GOES agreement, 0.847 ROC-AUC, ~29.1 min lead.",
+      "language": "Python",
+      "visibility": "PUBLIC",
+      "status": "ISRO HACKATHON",
+      "tags": ["Python", "PyTorch", "LightGBM", "Astropy"],
+      "url": "https://github.com/PATILPARTH1500/TEJAS"
+    },
+    {
+      "code": "SYS-02",
+      "name": "MEDIMESH",
+      "repo": "MEDIMESH-INDIA/medimesh-platform",
+      "description": "Verified healthcare discovery platform across India. Co-Founder & CTO. 10 public guides, 6 verification states, 962-line Prisma schema, zero ads.",
+      "language": "TypeScript",
+      "visibility": "PRIVATE",
+      "status": "CO-FOUNDER",
+      "tags": ["Next.js", "TypeScript", "Prisma", "PostgreSQL"],
+      "url": "https://github.com/MEDIMESH-INDIA/medimesh-platform"
+    },
+    {
+      "code": "SYS-03",
+      "name": "IOT GAS GUARD",
+      "repo": "PATILPARTH1500/IOT-GAS-GUARD",
+      "description": "ESP32 hazardous gas & air safety monitor with MQ-4, MQ-135, MQ-7 sensors, on-device noise filtering, real-time telemetry, and 3-state alerts.",
+      "language": "TypeScript",
+      "visibility": "PUBLIC",
+      "status": "DEPLOYED",
+      "tags": ["ESP32", "C++", "React", "Firebase"],
+      "url": "https://github.com/PATILPARTH1500/IOT-GAS-GUARD"
+    },
+    {
+      "code": "SYS-04",
+      "name": "VYOM",
+      "repo": "PATILPARTH1500/VYOM",
+      "description": "Privacy-first offline AI desktop assistant combining local wake-word voice commands, faster-whisper speech-to-text, and OpenCV gesture control.",
+      "language": "Python",
+      "visibility": "PUBLIC",
+      "status": "LOCAL AI",
+      "tags": ["Python", "Flask", "OpenCV", "ONNX"],
+      "url": "https://github.com/PATILPARTH1500/VYOM"
+    }
+  ],
+  "links": [
+    {
+      "num": "01",
+      "label": "GitHub",
+      "handle": "@PATILPARTH1500",
+      "icon": "github",
+      "url": "https://github.com/PATILPARTH1500"
+    },
+    {
+      "num": "02",
+      "label": "LinkedIn",
+      "handle": "parth-patil",
+      "icon": "linkedin",
+      "url": "https://www.linkedin.com/in/parth-patil-b62809298/"
+    },
+    {
+      "num": "03",
+      "label": "Email",
+      "handle": "patilparth150@gmail.com",
+      "icon": "gmail",
+      "url": "mailto:patilparth150@gmail.com"
+    },
+    {
+      "num": "04",
+      "label": "Portfolio",
+      "handle": "parth-patil-jade.vercel.app",
+      "icon": "vercel",
+      "url": "https://parth-patil-jade.vercel.app/"
+    }
+  ]
+}

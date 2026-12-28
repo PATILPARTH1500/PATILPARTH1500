@@ -1,13 +1,29 @@
 {
-  "name": "patilparth1500-profile",
+  "name": "patilparth1500",
   "version": "1.0.0",
-  "private": true,
-  "description": "Build script for Parth Patil's GitHub profile dashboard SVG.",
+  "description": "Animated monochrome GitHub profile README cards for Parth Patil.",
+  "main": "profile/render.mjs",
   "type": "module",
   "scripts": {
-    "build": "node build/build-profile.mjs"
+    "fetch": "node profile/fetch.mjs",
+    "render": "node profile/render.mjs",
+    "build": "node profile/fetch.mjs && node profile/render.mjs",
+    "preview": "node profile/preview.mjs",
+    "build:legacy": "node build/build-profile.mjs"
   },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/PATILPARTH1500/PATILPARTH1500.git"
+  },
+  "license": "ISC",
   "engines": {
     "node": ">=18"
+  },
+  "dependencies": {
+    "@fontsource/jetbrains-mono": "5.3.1",
+    "@fontsource/space-grotesk": "^6.0.1",
+    "sharp": "0.35.6",
+    "simple-icons": "16.41.0",
+    "subset-font": "2.10.0"
   }
 }
