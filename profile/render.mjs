@@ -43,7 +43,7 @@ function pictureTag(name, alt, width) {
     `<picture>`,
     `  <source media="(prefers-color-scheme: dark)" srcset="profile/cards/${name}-dark.svg" />`,
     `  <source media="(prefers-color-scheme: light)" srcset="profile/cards/${name}-light.svg" />`,
-    `  <img alt="${alt}" src="profile/cards/${name}-dark.svg" width="${width}" />`,
+    `  <img alt="${alt}" src="profile/cards/${name}-light.svg" width="${width}" />`,
     `</picture>`,
   ].join("\n");
 }
