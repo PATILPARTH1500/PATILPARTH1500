@@ -91,7 +91,7 @@
     <text x="594" y="38" text-anchor="end" font-size="11" font-weight="400" letter-spacing="1.2" class="mono-m">BY BYTE SHARE</text>
     <line x1="36" y1="52" x2="594" y2="52" stroke="#D4D4D0" stroke-width="1"/>
   </g>
-  <rect x="36" y="74" width="246" height="14" rx="1" fill="#080808" class="bar-fill" style="animation-delay:0.00s"/><rect x="285" y="74" width="87" height="14" rx="1" fill="#3F3F3C" class="bar-fill" style="animation-delay:0.08s"/><rect x="375" y="74" width="82" height="14" rx="1" fill="#70706B" class="bar-fill" style="animation-delay:0.16s"/><rect x="460" y="74" width="55" height="14" rx="1" fill="#A1A19C" class="bar-fill" style="animation-delay:0.24s"/><rect x="518" y="74" width="76" height="14" rx="1" fill="#CCCCCA" class="bar-fill" style="animation-delay:0.32s"/>
+  <rect x="36" y="74" width="246" height="14" rx="1" fill="#080808" class="bar-fill" style="animation-delay:0.00s"/><rect x="285" y="74" width="87" height="14" rx="1" fill="#3F3F3C" class="bar-fill" style="animation-delay:0.08s"/><rect x="375" y="74" width="82" height="14" rx="1" fill="#70706B" class="bar-fill" style="animation-delay:0.16s"/><rect x="460" y="74" width="60" height="14" rx="1" fill="#A1A19C" class="bar-fill" style="animation-delay:0.24s"/><rect x="523" y="74" width="71" height="14" rx="1" fill="#CCCCCA" class="bar-fill" style="animation-delay:0.32s"/>
   
   <g>
     <rect x="36" y="117" width="10" height="10" rx="1" fill="#080808"/>
@@ -117,16 +117,16 @@
   <g>
     <rect x="36" y="231" width="10" height="10" rx="1" fill="#A1A19C"/>
     <text x="54" y="241" font-size="14" font-weight="500" class="disp">JavaScript</text>
-    <text x="594" y="241" text-anchor="end" font-size="13" font-weight="700" class="mono">10%</text>
+    <text x="594" y="241" text-anchor="end" font-size="13" font-weight="700" class="mono">11%</text>
     <rect x="36" y="250" width="558" height="4" rx="1" fill="#E7E7E3"/>
-    <rect x="36" y="250" width="56" height="4" rx="1" fill="#A1A19C" class="bar-fill" style="animation-delay:0.39s"/>
+    <rect x="36" y="250" width="61" height="4" rx="1" fill="#A1A19C" class="bar-fill" style="animation-delay:0.39s"/>
   </g>
   <g>
     <rect x="36" y="269" width="10" height="10" rx="1" fill="#CCCCCA"/>
     <text x="54" y="279" font-size="14" font-weight="500" class="disp">Other</text>
-    <text x="594" y="279" text-anchor="end" font-size="13" font-weight="700" class="mono">14%</text>
+    <text x="594" y="279" text-anchor="end" font-size="13" font-weight="700" class="mono">13%</text>
     <rect x="36" y="288" width="558" height="4" rx="1" fill="#E7E7E3"/>
-    <rect x="36" y="288" width="78" height="4" rx="1" fill="#CCCCCA" class="bar-fill" style="animation-delay:0.47s"/>
+    <rect x="36" y="288" width="73" height="4" rx="1" fill="#CCCCCA" class="bar-fill" style="animation-delay:0.47s"/>
   </g>
 
 </svg>

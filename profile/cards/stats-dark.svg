@@ -94,7 +94,7 @@
 
   <!-- Hero Contribution Readout -->
   <rect x="36" y="70" width="558" height="96" rx="2" fill="#121212" stroke="#4A4A4A" stroke-width="1"/>
-  <text x="56" y="132" font-size="52" font-weight="700" letter-spacing="-1.5" class="disp">475</text>
+  <text x="56" y="132" font-size="52" font-weight="700" letter-spacing="-1.5" class="disp">477</text>
   <text x="574" y="106" text-anchor="end" font-size="12" font-weight="700" letter-spacing="1.4" class="mono">TOTAL CONTRIBUTIONS</text>
   <text x="574" y="126" text-anchor="end" font-size="10.5" font-weight="400" class="mono-m">TRAILING 12-MONTH ACTIVITY</text>
   <rect x="56" y="148" width="518" height="4" rx="1" fill="#1A1A1A"/>
