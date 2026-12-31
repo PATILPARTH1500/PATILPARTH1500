@@ -94,18 +94,18 @@
 
   <!-- Hero Contribution Readout -->
   <rect x="36" y="70" width="558" height="96" rx="2" fill="#EFEFED" stroke="#A8A8A3" stroke-width="1"/>
-  <text x="56" y="132" font-size="52" font-weight="700" letter-spacing="-1.5" class="disp">478</text>
+  <text x="56" y="132" font-size="52" font-weight="700" letter-spacing="-1.5" class="disp">487</text>
   <text x="574" y="106" text-anchor="end" font-size="12" font-weight="700" letter-spacing="1.4" class="mono">TOTAL CONTRIBUTIONS</text>
   <text x="574" y="126" text-anchor="end" font-size="10.5" font-weight="400" class="mono-m">TRAILING 12-MONTH ACTIVITY</text>
   <rect x="56" y="148" width="518" height="4" rx="1" fill="#E7E7E3"/>
-  <rect x="56" y="148" width="444" height="4" rx="1" fill="#080808" class="bar-fill"/>
+  <rect x="56" y="148" width="445" height="4" rx="1" fill="#080808" class="bar-fill"/>
 
   
   <g>
     <rect x="36" y="182" width="271" height="54" rx="2" fill="#EFEFED" stroke="#D4D4D0" stroke-width="1"/>
     <text x="52" y="205" font-size="10" font-weight="700" letter-spacing="1.2" class="mono-m">PUBLIC REPOS</text>
     <text x="52" y="224" font-size="10" font-weight="400" class="mono-m">VERIFIED</text>
-    <text x="291" y="219" text-anchor="end" font-size="26" font-weight="700" class="disp">14</text>
+    <text x="291" y="219" text-anchor="end" font-size="26" font-weight="700" class="disp">15</text>
   </g>
   <g>
     <rect x="323" y="182" width="271" height="54" rx="2" fill="#EFEFED" stroke="#D4D4D0" stroke-width="1"/>
